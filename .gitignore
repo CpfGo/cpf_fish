@@ -8,6 +8,8 @@ __pycache__/
 sim/lvgl
 sim/build/
 sim/fishsim
+sim/fishsim.exe
+sim/win_shim/
 model/runw
 firmware/ref/
 model/runq4
