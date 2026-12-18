@@ -15,7 +15,9 @@ q4_host
 firmware/host_test/q4_host
 firmware/build/
 firmware/build-szpi/
+firmware/build-szpi-611/
 firmware/sdkconfig.szpi.local*
+firmware/sdkconfig.szpi.611.local
 firmware/sdkconfig
 firmware/sdkconfig.old
 firmware/managed_components/
